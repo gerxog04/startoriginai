@@ -105,7 +105,7 @@ export function ChatWindow({ chatId, onToggleSidebar, sidebarOpen }: ChatWindowP
           </h2>
           <p className="text-xs text-gray-400">
             <a href="https://startorigin.me" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600">
-              startorigin.me
+              Explore Problems
             </a>{" "}
             •{" "}
             <a
@@ -114,7 +114,7 @@ export function ChatWindow({ chatId, onToggleSidebar, sidebarOpen }: ChatWindowP
               rel="noopener noreferrer"
               className="hover:text-gray-600"
             >
-              ai.startorigin.me
+              StartOrigin AI
             </a>
           </p>
         </div>
